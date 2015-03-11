@@ -1,4 +1,4 @@
-There are two method of adding a new Bundle to Lintalist.
+There are two methods of adding a new Bundle to Lintalist.
 
 1. Create a new bundle in your text editor and copy that file to the \bundle\ folder and reload.
 2. Use Lintalist to create a bundle and start adding snippets.
