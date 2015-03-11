@@ -1,4 +1,3 @@
-## Plugins under development
+More detailed help for:
 
-* [ ] ClipboardEx - manipulate clipboard (lower case, upper case, title case, wrap text)
-* [ ] SelectedEx - same features as ClipboardEx
+1. [Adding a new Bundle using Lintalist](https://github.com/lintalist/lintalist/wiki/Adding-a-new-Bundle-using-Lintalist)
