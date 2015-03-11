@@ -19,7 +19,7 @@ The Lintalist Bundle Editor will open on the second tab where you can enter the 
 ![](https://raw.githubusercontent.com/lintalist/lintalist-wiki/master/i/new-bundle-step-2.png)
 
 The most important fields are Name and TitleMatch. The name is used in the Bundle menu and the TitleMatch will allow you to make
-a Bundle context sensitive which means the search, abbrevations and shorthands will only be available in Windows which match
+a Bundle context sensitive which means the search, abbreviations and shortcuts will only be available in Windows which match
 the title you enter in the TitleMatch field.
 
 In our example: you can see we've used "Oracle SQL" (sans quotes) as a TitleMatch.
@@ -46,7 +46,7 @@ Now you can start adding Snippets. Open the Lintalist search window again and se
 
 ## Step 6
 
-Once selected you will see a checkmark appear before the Bundle name and also that the Bundle is locked:
+Once selected you will see a check mark appear before the Bundle name and also that the Bundle is locked:
 
 ![](https://raw.githubusercontent.com/lintalist/lintalist-wiki/master/i/new-bundle-step-6.png)
 
@@ -60,12 +60,12 @@ Add the text(s) to Part 1 & 2 and other information and click Save
 
 ## Step 8
 
-A message box will show the new bundle has been added:
+A message box will show the new snippet has been added:
 
 ![](https://raw.githubusercontent.com/lintalist/lintalist-wiki/master/i/new-bundle-step-8.png)
 
 You can simply continue to add new snippets if you wish. Once ready do not forget to unlock the bundle by ticking
-the Lock checkbox in the Lintalist search window.
+the Lock check box in the Lintalist search window.
 
 ## Step 9
 
