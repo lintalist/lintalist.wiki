@@ -52,7 +52,7 @@ Note: "bundles\" is automatically removed from the path, so no need to include i
 
 ------------------------------------------------------------------
 
-###### DisplayBundle [v1.5]+
+###### DisplayBundle [v1.5]
 
 Do (not) show Bundle name in search results and set if you wish to use colours.
 
@@ -89,7 +89,7 @@ The number of maximum results while searching (loaded bundle(s) may be very larg
 
 ------------------------------------------------------------------
 
-###### MinLen=1
+###### MinLen
 
 Number of characters to type before the bundles is being searched in the Search GUI.  
 This can increase the responsiveness of the program when searching really large lists.
@@ -137,7 +137,7 @@ What part of the snippet to show in the preview area.
 HotKey used to start searching (e.g. cut word to the left, launch Gui and search, if only one match is found act accordingly).  
 Note that some editors cut or copy and entire line if no selection is made so (UltraEdit, Sublime Text Editor, Editpad ...).  
 See http://ahkscript.org/docs/Hotkeys.htm#Symbols and http://ahkscript.org/docs/KeyList.htm for other keys.  
-If you want to disable QuickSearchHotkey simply delete the hotkey above (e.g. make it empty)
+If you want to disable QuickSearchHotkey simply delete the hotkey (e.g. make it empty)
 
 ------------------------------------------------------------------
 
@@ -161,13 +161,13 @@ Create shortcut (lnk) in on the Desktop to start LintaList.
 
 ###### SetStartup
 
-Create shortcut (lnk) in the startup folder to Lintalist starts automatically.
+Create shortcut (lnk) in the startup folder so Lintalist starts automatically.
 
 ------------------------------------------------------------------
 
 ###### ShowGrid
 
-Show a Grid in the listview of the Search GUI
+Show a Grid in the listview of the Search GUI.
 
 ------------------------------------------------------------------
 
