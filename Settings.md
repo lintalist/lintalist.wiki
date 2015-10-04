@@ -45,6 +45,19 @@ Check with Mouse and MouseAlternative settings to set your preferred combination
 
 ------------------------------------------------------------------
 
+###### ColumnWidth [v1.6]
+
+Set percentage of width for part1 and part2 in Search GUI https://github.com/lintalist/lintalist/issues/22
+
+------------------------------------------------------------------
+
+###### ColumnSort [v1.6]
+
+Optional sort for the five columns in the listview https://github.com/lintalist/lintalist/issues/21  
+Hotkeys: ctrl-1 to 5
+
+------------------------------------------------------------------
+
 ###### DefaultBundle
 
 If no matching bundle can be found based on the window title load this bundle.  
@@ -126,6 +139,13 @@ Retain current clipboard or set it as current clipboard content.
 
 ------------------------------------------------------------------
 
+###### PlaySound [v1.7]
+
+Play sounds after paste, open or close of Search Gui (beeps, default Windows media or user files) - https://github.com/lintalist/lintalist/issues/45
+
+
+------------------------------------------------------------------
+
 ###### PreviewSection
 
 What part of the snippet to show in the preview area.
@@ -144,6 +164,13 @@ If you want to disable QuickSearchHotkey simply delete the hotkey (e.g. make it 
 ###### SearchMethod
 
 There are four types of search available, see documentation for more information on the various types, can be set in Search GUI.
+
+------------------------------------------------------------------
+  
+###### SearchLetterVariations [v1.7]
+
+Allow for variations of letters in search query - https://github.com/lintalist/lintalist/issues/33  
+Searching for 'e' is translated to searching for 'eéèë...' etc  
 
 ------------------------------------------------------------------
 
@@ -186,6 +213,12 @@ Show Lintalist Quickstart Guide at start up of program.
 ###### SingleClickSends
 
 You can change what happens if you click once on an entry in the search results (see DoubleClickSends).
+
+------------------------------------------------------------------
+
+###### SnippetEditor [v1.7]
+
+Allow user to set editor to use for "Edit in Editor" button in the Snippet Editor - https://github.com/lintalist/lintalist/issues/46
 
 ------------------------------------------------------------------
 
@@ -282,7 +315,7 @@ Icon used for Text only snippets (e.g. no script).
 
 ------------------------------------------------------------------
 
-###### Icon2=ScriptIcon.ico
+###### Icon2
 
 Icon used for snippets with a script.
 
